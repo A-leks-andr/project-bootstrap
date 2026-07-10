@@ -8,3 +8,18 @@ wheels/
 
 # Virtual environments
 .venv
+
+*.cast
+.coverage
+coverage.xml
+.env
+.env.local
+.vscode
+db.sqlite3
+staticfiles_collected/admin
+instruction.txt
+htmlcov/
+*.lcov
+.dockerignore
+Dockerfile
+docker-compose.yml
